@@ -95,3 +95,8 @@ smart-city-data-intelligence/
 - Explore machine learning models for air quality prediction.
 - Investigate seasonal and hourly pollution patterns.
 - Integrate real-time environmental data.
+## Visualizations
+
+### Average Monthly CO Concentration
+
+![Monthly CO Concentration](images/monthly_co_concentration.png)
